@@ -1,4 +1,4 @@
-# 🍔 Marketing Campaign A/B Testing Analysis (Excel)
+#  Marketing Campaign A/B Testing Analysis (Excel)
 
 ## 📌 Overview
 Not all marketing campaigns are created equal — and guessing is expensive.
